@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/invariant-averages-minimax. This repository is kept as a read-only archive.
+
 # Certified bounds on invariant averages from noisy samples: an exact minimax law
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
